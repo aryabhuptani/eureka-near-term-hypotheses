@@ -8,3 +8,4 @@ Canonical working source remains in Arya's local Sable workspace.
 
 - Near-Term Hypotheses Evidence Map: `/`
 - Harness Arena Challenge PRD: `/harness-arena-challenge-prd/`
+- Trace Architecture for SFT and RL: `/trace-architecture-sft-rl/`
